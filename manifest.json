@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Local Cookie Exporter",
+  "description": "安全なローカル専用 Cookie エクスポーター（外部送信なし）",
+  "version": "1.0",
+  "permissions": ["cookies", "downloads", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
